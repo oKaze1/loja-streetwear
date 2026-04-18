@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOID | Streetwear</title>
+  <meta
+    name="description"
+    content="VOID e uma marca streetwear com estetica urbana, pecas minimalistas e atitude de rua."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bebas+Neue&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <div class="container nav-wrapper">
+        <a href="#home" class="logo" aria-label="VOID home">VOID</a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav">
+          <a href="#home">Inicio</a>
+          <a href="#catalogo">Drop</a>
+          <a href="#carrinho">Carrinho</a>
+          <a href="#manifesto">Manifesto</a>
+          <button class="cart-button" type="button" aria-label="Abrir carrinho rapido">
+            Mini cart
+            <span class="cart-count" data-cart-count>0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">Drop 2026</p>
+          <h1>Street uniform para quem ocupa a cidade.</h1>
+          <p class="hero-text">
+            VOID traduz o caos urbano em pecas de corte forte, contraste alto e atitude de rua.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalogo">Explorar colecao</a>
+            <a class="btn btn-secondary" href="#carrinho">Ir para carrinho</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-strip">
+        <div class="container featured-grid">
+          <article>
+            <span>01</span>
+            <h2>Escolha completa</h2>
+            <p>Cada peca agora pode ser configurada com tamanho e cor antes de entrar no carrinho.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h2>Carrinho ativo</h2>
+            <p>Resumo da compra em tempo real com produtos, variacoes e total atualizado.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h2>Checkout direto</h2>
+            <p>Finalizacao rapida via WhatsApp com mensagem pronta para envio.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalogo">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Catalogo</p>
+              <h2>Pecas para dominar a rua</h2>
+            </div>
+            <p class="section-copy">
+              Escolha categoria, configure tamanho e cor, e adicione a combinacao certa ao carrinho.
+            </p>
+          </div>
+
+          <div class="filters" role="tablist" aria-label="Filtrar produtos">
+            <button class="filter-btn active" type="button" data-filter="todos">Todos</button>
+            <button class="filter-btn" type="button" data-filter="camisetas">Camisetas</button>
+            <button class="filter-btn" type="button" data-filter="hoodies">Hoodies</button>
+            <button class="filter-btn" type="button" data-filter="calcas">Calcas</button>
+          </div>
+
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="cart-section" id="carrinho">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Carrinho</p>
+              <h2>Resumo da compra</h2>
+            </div>
+            <p class="section-copy">
+              Revise os itens do drop, confira as variacoes e finalize seu pedido direto no WhatsApp.
+            </p>
+          </div>
+
+          <div class="cart-section-grid">
+            <div class="cart-list-card">
+              <div class="cart-list-head">
+                <h3>Itens selecionados</h3>
+                <span data-cart-summary>0 itens</span>
+              </div>
+              <div class="cart-list" data-cart-list></div>
+            </div>
+
+            <aside class="checkout-card">
+              <p class="eyebrow">Checkout</p>
+              <h3>Feche o pedido em segundos</h3>
+              <p class="checkout-copy">
+                Quando finalizar, a VOID prepara uma mensagem automatica com os produtos, tamanhos, cores e total.
+              </p>
+              <div class="checkout-total">
+                <span>Total</span>
+                <strong data-cart-total>R$ 0,00</strong>
+              </div>
+              <button class="btn btn-primary btn-full" type="button" data-checkout>
+                Finalizar compra no WhatsApp
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="manifesto" id="manifesto">
+        <div class="container manifesto-grid">
+          <div>
+            <p class="eyebrow">Manifesto</p>
+            <h2>VOID nao veste tendencia. VOID constroi impacto.</h2>
+          </div>
+          <p>
+            Inspirada pela energia crua da rua, a marca une minimalismo brutalista, cortes amplos
+            e tipografia dominante para criar uma identidade direta, sem ruido e sem concessoes.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" data-cart-panel aria-hidden="true">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Mini cart</p>
+          <h2>Seu drop</h2>
+        </div>
+        <button class="icon-button" type="button" data-close-cart aria-label="Fechar carrinho">x</button>
+      </div>
+      <div class="cart-items" data-mini-cart-items></div>
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong data-cart-total>R$ 0,00</strong>
+        </div>
+        <button class="btn btn-secondary btn-full" type="button" data-scroll-cart>
+          Ver carrinho completo
+        </button>
+        <button class="btn btn-primary btn-full" type="button" data-checkout>
+          Finalizar compra
+        </button>
+      </div>
+    </aside>
+
+    <div class="overlay" data-overlay hidden></div>
+
+    <div class="product-modal" data-product-modal aria-hidden="true">
+      <div class="modal-card">
+        <button class="icon-button modal-close" type="button" data-close-modal aria-label="Fechar detalhes">x</button>
+        <div class="modal-media">
+          <img src="" alt="" data-modal-image>
+        </div>
+        <div class="modal-body">
+          <p class="eyebrow" data-modal-category></p>
+          <h2 data-modal-name></h2>
+          <strong class="modal-price" data-modal-price></strong>
+          <p class="modal-description" data-modal-description></p>
+
+          <div class="selector-grid">
+            <label class="selector-group">
+              <span>Tamanho</span>
+              <select data-modal-size>
+                <option value="">Escolha o tamanho</option>
+              </select>
+            </label>
+            <label class="selector-group">
+              <span>Cor</span>
+              <select data-modal-color>
+                <option value="">Escolha a cor</option>
+              </select>
+            </label>
+          </div>
+
+          <button class="btn btn-primary" type="button" data-modal-add>
+            Adicionar ao carrinho
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
